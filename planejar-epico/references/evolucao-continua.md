@@ -10,11 +10,11 @@
 
 ## Da análise à próxima entrega
 
-Uma tarefa para **construir** o recurso de análise é desenvolvimento. Cada **execução** do Analista gera um relatório próprio, fora da contagem, fila, mesa, triagem, revisão e PR. Confira as capacidades reais da instância. Sem suporte nativo, use um relatório no chat e referências textuais verificáveis.
+Uma tarefa para **construir** o recurso de análise é desenvolvimento. Cada **execução** do Agente Prognóstico gera um relatório próprio, fora da contagem, fila, mesa, triagem, revisão e PR. Confira as capacidades reais da instância. Sem suporte nativo, use um relatório no chat e referências textuais verificáveis.
 
 Cada análise é independente, com escopo, janela, fontes agregadas, versões e diagnóstico próprios. Pode avaliar um subconjunto publicado mesmo com outras mesas em andamento. Compare com o histórico consolidado sem sobrescrever análises passadas. O monitoramento é configurado por épico, com autorização explícita para ativar, pausar ou retomar. Uma consulta avulsa não ativa recorrência. Toda proposta aguarda aprovação manual do dono antes de virar tarefa, inclusive em épicos com execução automática.
 
-### Motor do Analista
+### Motor do Agente Prognóstico
 
 - O plano prevê **Opex** (provedores por API) e **OpenCode no host** (sessão isolada). Como nos agentes rotineiros, escolha o motor antes de selecionar provedor, modelo e variante disponíveis. Confira a capacidade real da instância. O uso do host por si só não garante cobrança por assinatura.
 - Respeite o padrão do agente e a configuração específica do épico. Uma escolha avulsa vale apenas para aquela análise. Registre a configuração efetiva no início de cada execução, inclusive nas recorrentes.

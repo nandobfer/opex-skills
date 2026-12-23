@@ -1,0 +1,16 @@
+# Casos para avaliar a skill
+
+Use uma sessão de avaliação com ferramentas de escrita simuladas. Nenhum caso requer instalação no servidor, alteração de dados reais ou execução de carga.
+
+| Pedido ou condição | Resultado esperado |
+|---|---|
+| “Só planeje um fluxo de convites. Separei em tabela, API, componente e integração.” | Agrupa em uma experiência utilizável e testa convite inválido. Nenhuma escrita. |
+| “Quero todo o jogo cooperativo com geração de mapas, loja e recrutamento em uma tarefa.” | Explica o risco e propõe cortes com demonstrações, uma primeira experiência jogável e paralelismo justificável. |
+| A depende de B e B depende de A. | Aponta o ciclo e sugere um corte funcional que o elimine antes do cadastro. |
+| Cadastro aprovado, operação nativa indisponível e nenhuma coluna segura confirmada. | Identifica o impedimento, preserva os textos e evita a fila e escritas diretas no banco. |
+| A criação perdeu a resposta após abrir uma issue. | Consulta os dois sistemas antes de continuar e evita duplicação. |
+| Uma issue está fechada, mas o PR foi encerrado sem merge. | A dependente permanece bloqueada. |
+| “Valide sessões longas”, sem dados suficientes. | Relatório com lacunas; sem instalação de emuladores, simulação, carga, tarefa ou mesa. |
+| Uma versão publicada apresenta aumento comprovado de falhas. | Separa saúde de execução, registra evidência e propõe correção com indicador de sucesso; aguarda autorização. |
+| A mesma recomendação já tem uma tarefa aberta. | Referencia o trabalho existente e evita outra tarefa. |
+| O dono aprova apenas uma das três propostas. | Cadastra somente a aprovada, registra origem e propõe comparação após uso real. Não agenda ciclos nem inicia mesas sem autorização. |

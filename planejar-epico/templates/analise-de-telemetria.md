@@ -23,5 +23,8 @@ Se não houver ação sustentada pelos dados, omitir a tabela e explicar por qu�
 ## Comparação entre ciclos
 {Para cada achado anterior: entrega corretiva, versões e janelas comparáveis, amostras, variação, impacto e desfecho: resolvido, parcialmente resolvido, persistente, regressão ou inconclusivo.}
 
+## Execução
+{Quando disponível, registrar motor, provedor, modelo e variante efetivos, duração, tokens, origem do consumo e limites encontrados. Distinguir estimativas de custos efetivos. Se a análise parou antes da chamada, registrar o motivo.}
+
 ## Próxima análise
 {O que comparar, versão ou janela necessária, condição de reavaliação e limites de acompanhamento autorizados.}

@@ -12,7 +12,14 @@
 
 Uma tarefa para **construir** o recurso de análise é desenvolvimento. Cada **execução** do Analista gera um relatório próprio, fora da contagem, fila, mesa, triagem, revisão e PR. Confira as capacidades reais da instância. Sem suporte nativo, use um relatório no chat e referências textuais verificáveis.
 
-O desenho aprovado usa o motor do Opex para o Analista. Cada análise é independente, com escopo, janela, fontes agregadas, versões e diagnóstico próprios. Pode avaliar um subconjunto publicado mesmo com outras mesas em andamento. Compare com o histórico consolidado sem sobrescrever análises passadas. O monitoramento é configurado por épico, com autorização explícita para ativar, pausar ou retomar. Uma consulta avulsa não ativa recorrência. Toda proposta aguarda aprovação manual do dono antes de virar tarefa, inclusive em épicos com execução automática.
+Cada análise é independente, com escopo, janela, fontes agregadas, versões e diagnóstico próprios. Pode avaliar um subconjunto publicado mesmo com outras mesas em andamento. Compare com o histórico consolidado sem sobrescrever análises passadas. O monitoramento é configurado por épico, com autorização explícita para ativar, pausar ou retomar. Uma consulta avulsa não ativa recorrência. Toda proposta aguarda aprovação manual do dono antes de virar tarefa, inclusive em épicos com execução automática.
+
+### Motor do Analista
+
+- O plano prevê **Opex** (provedores por API) e **OpenCode no host** (sessão isolada). Como nos agentes rotineiros, escolha o motor antes de selecionar provedor, modelo e variante disponíveis. Confira a capacidade real da instância. O uso do host por si só não garante cobrança por assinatura.
+- Respeite o padrão do agente e a configuração específica do épico. Uma escolha avulsa vale apenas para aquela análise. Registre a configuração efetiva no início de cada execução, inclusive nas recorrentes.
+- Os dois motores usam as mesmas evidências autorizadas em leitura e o mesmo formato de relatório. No host, restrinja a sessão aos dados e operações da análise. Se faltar isolamento ou acesso autorizado, sinalize o bloqueio. Nunca compense com terminal, acesso direto às fontes ou permissões gerais do host.
+- Respeite limites de tempo, passos, tokens, orçamento e cotas conhecidas. Distingua assinatura, crédito, preço de tabela e custo efetivo. Indique valores desconhecidos. Diante de indisponibilidade ou cota esgotada, explique o motivo e preserve o relatório anterior. Não troque de motor ou fonte de cobrança automaticamente.
 
 | Relação | Significado | Efeito sobre a execução |
 |---|---|---|

@@ -20,7 +20,7 @@
 {Grafo, ondas, ramos independentes, critério de liberação e confirmações humanas.}
 
 ## Observabilidade e análise de uso
-{Sinais por entrega, fontes existentes, amostra, janela e critério para reavaliar após publicação. Relatório separado do desenvolvimento; a análise fica fora da fila e da contagem de filhas. Registrar acompanhamento apenas se autorizado.}
+{Mapa de entregas → funcionalidades e operações do catálogo → fontes e sinais existentes. Identificar versões pelos deploys, amostra, janela e critério para reavaliar. Registrar monitoramento por épico e seus limites apenas se autorizado. Cada análise é independente, fora da fila e da contagem de filhas. Propostas exigem aprovação manual.}
 
 ## Histórico de evolução
 {Escopo original preservado, ciclos, achados, decisões sobre propostas, novas entregas aprovadas e comparação dos resultados.}

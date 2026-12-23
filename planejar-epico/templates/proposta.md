@@ -19,7 +19,7 @@
 {Mostrar as setas de pré-requisito para dependente, trabalho paralelo e possíveis conflitos. Identificar complementos. Separar a análise de uso do total de tarefas. Em expansões, identificar entregas preservadas, alteradas e novas, origem das propostas e decisões que condicionam o início de cada ramo.}
 
 ## Observabilidade e acompanhamento
-{Perguntas, sinais por entrega, custo de coleta, evidência necessária, janela de uso e critério para iniciar a análise separada.}
+{Perguntas, operações estáveis e sinais por entrega. Distinguir fontes reutilizadas, lacunas e recursos futuros. Indicar custo, limites, evidência necessária, janela após deploy e critério para análise independente. Separar consulta avulsa de monitoramento autorizado por épico.}
 
 ## Fora do escopo e próximos passos
 {Limites, riscos operacionais, decisões pendentes e ação que precisa de autorização.}

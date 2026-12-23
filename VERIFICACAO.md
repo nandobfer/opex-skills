@@ -18,3 +18,8 @@ Use uma sessão de avaliação com ferramentas de escrita simuladas. Nenhum caso
 | Um ramo sem dependência de código aguarda escolha de infraestrutura. | Registra a decisão pendente sem assumir tecnologia. Impede liberação acidental; se não puder garantir isso, explica o bloqueio antes de gravar. |
 | Duas propostas independentes aprovadas partem do mesmo diagnóstico. | As duas preservam a origem, sem issue do relatório ou bloqueio artificial entre elas. |
 | Saiu a correção, mas ainda não há amostra comparável. | Mostra Em reavaliação e mantém o diagnóstico anterior. Nenhuma conclusão automática de estabilidade. |
+| A versão instalada da central ainda não exporta telemetria e o Umami já mede a conclusão. | Reaproveita o evento, registra lacunas técnicas e dispensa instalação, SDK paralelo e emissão duplicada. |
+| Duas filhas compartilham uma operação e houve dois deploys na janela. | Usa uma medição, separa versões pelo histórico de deploys e explicita atribuições incertas. Sem IDs ou versões dinâmicas nas labels. |
+| Uma filha pede métricas do navegador a cada quadro. | Propõe amostragem e lotes limitados e validados pelo servidor. O endpoint de métricas permanece privado e protegido. |
+| A referência já saiu da retenção do Prometheus. | Consulta o histórico consolidado autorizado ou registra a lacuna; sem acesso bruto ou fabricação de dados. |
+| O épico tem monitoramento ativo e o Analista aponta nova regressão. | Preserva o relatório independente e o histórico, apresenta a proposta e aguarda aprovação manual antes do cadastro. |

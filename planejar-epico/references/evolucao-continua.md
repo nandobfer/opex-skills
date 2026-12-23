@@ -12,6 +12,8 @@
 
 Uma tarefa para **construir** o recurso de análise é desenvolvimento. Cada **execução** do Analista gera um relatório próprio, fora da contagem, fila, mesa, triagem, revisão e PR. Confira as capacidades reais da instância. Sem suporte nativo, use um relatório no chat e referências textuais verificáveis.
 
+O desenho aprovado usa o motor do Opex para o Analista. Cada análise é independente, com escopo, janela, fontes agregadas, versões e diagnóstico próprios. Pode avaliar um subconjunto publicado mesmo com outras mesas em andamento. Compare com o histórico consolidado sem sobrescrever análises passadas. O monitoramento é configurado por épico, com autorização explícita para ativar, pausar ou retomar. Uma consulta avulsa não ativa recorrência. Toda proposta aguarda aprovação manual do dono antes de virar tarefa, inclusive em épicos com execução automática.
+
 | Relação | Significado | Efeito sobre a execução |
 |---|---|---|
 | Raiz → filha | Filiação | Organiza o épico. |

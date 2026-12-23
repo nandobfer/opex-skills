@@ -1,9 +1,9 @@
 # Análise de uso — {épico e ciclo}
 
-**Relatório de leitura.** {Data, ambiente, versão publicada, intervalo de uso, referência anterior e fontes agregadas.}
+**Relatório de leitura.** {Data, escopo, funcionalidades e operações, ambiente, versões confirmadas pelos deploys, intervalo de uso, referência anterior e fontes agregadas autorizadas.}
 
 ## Cobertura e limitações
-{Exposição real, tamanho e diversidade da amostra, perdas, mudanças na coleta e limites das conclusões.}
+{Exposição real, tamanho e diversidade da amostra, perdas, mudanças na coleta e limites das conclusões. Distinguir séries disponíveis de histórico consolidado. Explicitar lacunas de retenção e de atribuição.}
 
 ## Saúde por entrega
 | Entrega | Saúde observada | Sinal, unidade e amostra | Referência | Confiança e motivo |

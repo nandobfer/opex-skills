@@ -28,7 +28,7 @@ Leia [dimensionamento](references/dimensionamento-de-entregas.md), [dependência
 - Una dados, lógica, interface, integrações, testes e medição do mesmo resultado. Uma migração, rota ou componente isolado raramente justifica uma mesa.
 - Divida quando houver experiências independentes, riscos que merecem avaliação separada ou uma revisão humana extensa demais. A primeira entrega já deve funcionar de ponta a ponta.
 - Numere as entregas com identificadores locais estáveis (E01, E02…). Reserve códigos reais para depois do cadastro. Mostre pré-requisitos diretos, motivo de cada seta, trabalho paralelo e ordem sugerida. A raiz só acompanha.
-- Desde a primeira entrega, leia [telemetria](references/telemetria.md) e [segurança operacional](references/seguranca-operacional.md). Inclua em cada filha uma pergunta de uso, sinais, limites de coleta e as restrições que a mesa precisa receber. Preserve testes funcionais e de regressão em cada entrega.
+- Desde a primeira entrega, leia [telemetria](references/telemetria.md) e [segurança operacional](references/seguranca-operacional.md). Em cada filha, ligue uma pergunta de uso e um risco técnico às funcionalidades e operações do catálogo, às fontes que já medem o resultado e aos limites de coleta. Registre lacunas sem exigir um SDK futuro. Preserve testes funcionais e de regressão.
 - Reserve a análise do uso real como etapa separada. Nunca cadastre uma filha genérica de validação final, teste de carga ou análise de telemetria para fechar a lista.
 - Em uma ampliação, leia [evolução contínua](references/evolucao-continua.md). Preserve o épico existente, o escopo das mesas ativas e as decisões já confirmadas. Distinga dependências técnicas, decisões em aberto e autorização de início.
 
@@ -42,6 +42,6 @@ Siga o [fluxo de desenvolvimento](references/fluxo-de-desenvolvimento.md) e a [c
 
 ## 4. Análise de uso e próximos ciclos
 
-Quando solicitada, leia [evolução contínua](references/evolucao-continua.md), [telemetria](references/telemetria.md), [segurança operacional](references/seguranca-operacional.md) e o [modelo de análise](templates/analise-de-telemetria.md). Use dados reais agregados, com acesso somente leitura e janela delimitada. Sem evidência suficiente, registre lacunas. Não gere tráfego para completar a amostra.
+Quando solicitada, leia [evolução contínua](references/evolucao-continua.md), [telemetria](references/telemetria.md), [segurança operacional](references/seguranca-operacional.md) e o [modelo de análise](templates/analise-de-telemetria.md). Confirme as versões pelos deploys do Opex. Consulte apenas agregados autorizados para o épico e a janela em análise. Sem evidência suficiente, registre lacunas. Não gere tráfego para completar a amostra.
 
 Entregue um relatório separado da mesa. Se o Opex não oferecer um objeto próprio para análise, entregue no chat. Não simule o recurso criando tarefa, issue, PR ou dependência falsa. Atribua achados a entregas apenas quando houver evidência. Sugira correções, melhorias ou extensões com impacto esperado e forma de reavaliar. Cadastre somente as propostas aprovadas, seguindo a etapa 3. A próxima análise compara o resultado após uso da nova versão. Nunca inicie um ciclo recorrente por conta própria.

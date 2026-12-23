@@ -2,9 +2,28 @@
 
 ## Especificar a coleta na filha
 
-Pergunte o que mudaria a próxima decisão. Comece com um resultado de uso e um risco técnico. Se uma métrica existente responder à pergunta, indique como consultá-la. Se faltar instrumentação, incorpore a coleta mínima à própria experiência. Exija teste de emissão em sucesso e falha, sem gerar carga no servidor.
+Pergunte o que mudaria a próxima decisão. Comece com um resultado de uso e um risco técnico. Confira o catálogo, as medições e os painéis existentes. Se já houver resposta, indique como consultá-la e preserve um único ponto de emissão. Se faltar instrumentação, planeje o mínimo possível na própria entrega com os recursos disponíveis. Registre lacunas sem inventar integrações.
 
-Quando a arquitetura ainda estiver em discussão, separe sinais desejados de fontes disponíveis. Documente o que já pode ser medido com os recursos do projeto e o que depende de decisão. Mantenha a coleta independente de um fornecedor até existir escolha confirmada. Uma solução compartilhada futura não deve bloquear uma entrega que já consegue medir o comportamento com segurança.
+## Arquitetura aprovada para o Opex
+
+O Opex é o piloto. Confira o que está implementado no projeto e no ambiente antes de escrever critérios de aceite. Nos demais projetos, confirme a adesão e respeite as decisões locais. A adoção do SDK unificado segue conceitos do OpenTelemetry (instrumentos, unidades e atributos). O módulo de telemetria terá entrada independente em `@nandobfer/integracoes`. Só use essa entrada quando publicada e disponível na versão instalada. Até lá, reaproveite os recursos atuais, sem criar SDK paralelo, instalar dependências ou bloquear a entrega por essa migração.
+
+| Fonte | Uso e limites |
+|---|---|
+| Prometheus compartilhado | Métricas técnicas agregadas, como contagens de resultados e histogramas de duração. Gerido pelo ambiente Opex na rede Docker privada `prometheus-network`, endereço interno `http://prometheus:9090`. Coleta a cada 30 s; orçamento inicial de 1 vCPU e 1,5 GiB de RAM. Retenção de 15 dias ou 6 GiB, o que limitar primeiro. |
+| Umami existente | Comportamento e eventos de produto, como início e conclusão de um fluxo. Verifique eventos e páginas já cobertos antes de propor outro envio. |
+| Pino | Logs estruturados e sanitizados para investigação técnica. Loki, Grafana, Tempo e OpenTelemetry Collector ficam para uma etapa futura. |
+| MongoDB do Opex | Diagnósticos e histórico consolidado para comparar ciclos além da retenção das séries. Preserve referência, janela, amostra, perdas e versão; evite copiar eventos ou logs brutos. |
+
+Prefira os painéis nativos do Opex. Agentes consultam apenas resumos autorizados, em leitura, com escopo de projeto, épico, ambiente, período e volume limitados. Não forneça credenciais, acesso direto aos serviços, consultas arbitrárias ou dados brutos. Se faltar um resumo, descreva o que não pôde ser avaliado. Em textos públicos, omita endereços internos, detalhes privados, identificadores de pessoas e segredos.
+
+## Catálogo e atribuição
+
+Associe cada filha às chaves estáveis de funcionalidade e operação do catálogo do Opex. Se faltarem chaves, proponha nomes e definições sem apresentá-los como cadastrados. Use apenas dimensões de conjunto pequeno e fechado nas etiquetas (labels). Nunca inclua IDs de épico, tarefa, usuário, sessão ou requisição, URL real, texto livre, SHA ou versão dinâmica. No Opex, cruze o catálogo com os deploys por ambiente e intervalo para identificar a versão em uso e as entregas incluídas. Separe janelas com versões misturadas ou declare a atribuição inconclusiva.
+
+Exemplo: para `convites` / `aceitar`, consulte no Umami a proporção de fluxos iniciados que terminaram em aceite. No Prometheus, consulte a duração e a contagem de chamadas por resultado (`sucesso`, `expirado`, `erro`). Uma nova tentativa pode gerar outra chamada técnica; preserve o denominador de cada fonte. Se a operação servir a várias entregas, mantenha uma medição compartilhada.
+
+## Escolher e verificar sinais
 
 | Pergunta | Sinal útil | Contexto da comparação |
 |---|---|---|
@@ -14,9 +33,11 @@ Quando a arquitetura ainda estiver em discussão, separe sinais desejados de fon
 | Há gasto evitável de IA? | Latência, tokens, custo conhecido e reuso por resultado aceito | Operação e modelo; separar falhas e tentativas |
 | O jogo perde fluidez? | Tempo de quadro agregado, pausas e quedas por intervalo | Cena, faixa de entidades e capacidade do dispositivo |
 
-Para cada sinal indique: definição, unidade, origem, versão implantada, ambiente, período, regra de amostragem, agregação, retenção, quem consulta e como associar à entrega. Prefira chaves estáveis de funcionalidade/operação e um mapa de versões para entregas. Evite uma etiqueta nova para cada usuário, sessão ou requisição. Uma operação compartilhada pode afetar várias tarefas.
+Para cada sinal indique: definição, unidade, origem, ambiente, período, regra de amostragem, agregação, retenção, quem consulta e como associar à entrega pelo deploy.
 
-Use a infraestrutura existente. Agregue eventos frequentes em janelas, limite frequência e volume, descarte excedentes com contagem de perdas e impeça que a indisponibilidade da coleta bloqueie o produto. Não grave por quadro, movimento ou tecla. Separe tráfego de desenvolvimento, teste e produção. Documente a cobertura e o custo da coleta. Nunca inclua segredos, conteúdo de conversas, áudio, prompts, documentos, valores de formulário ou dados pessoais desnecessários.
+- Agregue e amostre eventos frequentes em janelas. Limite frequência e volume, descarte excedentes com contagem de perdas e mantenha o produto operacional se a coleta falhar. Não grave por quadro, movimento ou tecla. Separe desenvolvimento, prévia, teste e produção.
+- Mantenha o endpoint de métricas privado e protegido, acessível apenas ao coletor autorizado. O navegador nunca acessa o Prometheus. Para telemetria própria do navegador, envie lotes pequenos ao backend do app; valide origem, autorização, esquema, nomes e atributos permitidos, tamanho e frequência no servidor. Nunca inclua segredos, dados pessoais, conversas, áudio, prompts, documentos ou valores de formulário.
+- Exija testes direcionados com destinos simulados: emissão única em sucesso e falha, descarte seguro, rejeição de lotes inválidos e acesso indevido quando aplicável. Sem carga, tráfego sintético em produção ou instalação de serviços.
 
 ## Analisar em leitura, fora da mesa
 

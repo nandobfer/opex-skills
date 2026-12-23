@@ -21,7 +21,9 @@
 {Passos, entradas, saídas, regras, casos-limite, compatibilidade, dados compartilhados e integrações pertinentes. Incluir o conteúdo das decisões aprovadas aplicáveis, mesmo que também esteja no índice.}
 
 ## Telemetria e observabilidade
-{Pergunta de uso e risco técnico. Definir sinais, unidade, denominador, versão, ambiente, agregação, amostragem, retenção, limite de custo, onde consultar e como testar emissão. Se houver coleta adequada, identificar a fonte.}
+{Pergunta de uso e risco técnico. Indicar funcionalidade e operação estáveis, fonte reutilizada, lacunas e coleta mínima autorizada. Definir unidade, denominador, ambiente, versão pelo deploy, agregação, amostragem, retenção, custo e consulta. Usar somente labels de baixa cardinalidade, sem IDs dinâmicos, dados pessoais ou segredos. Não duplicar sinais nem exigir módulos futuros.}
+
+{Se houver coleta própria: proteger o endpoint privado de métricas; validar e limitar lotes do navegador no servidor. Testar emissão única, falhas e descarte sem afetar a experiência.}
 
 ## Segurança operacional
 Use os testes direcionados e recursos já disponíveis no projeto. Sem autorização explícita e específica do dono, não instale emuladores, simuladores, navegadores, ferramentas de carga, serviços ou dependências globais no servidor; não provisione infraestrutura, altere serviços compartilhados nem execute testes de carga, estresse, sessões prolongadas ou simulações de múltiplos usuários. Se faltar um recurso, registre a limitação e o impacto. Não gere tráfego para completar uma amostra de telemetria.

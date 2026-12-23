@@ -30,17 +30,18 @@ Leia [dimensionamento](references/dimensionamento-de-entregas.md), [dependência
 - Numere as entregas com identificadores locais estáveis (E01, E02…). Reserve códigos reais para depois do cadastro. Mostre pré-requisitos diretos, motivo de cada seta, trabalho paralelo e ordem sugerida. A raiz só acompanha.
 - Desde a primeira entrega, leia [telemetria](references/telemetria.md) e [segurança operacional](references/seguranca-operacional.md). Inclua em cada filha uma pergunta de uso, sinais, limites de coleta e as restrições que a mesa precisa receber. Preserve testes funcionais e de regressão em cada entrega.
 - Reserve a análise do uso real como etapa separada. Nunca cadastre uma filha genérica de validação final, teste de carga ou análise de telemetria para fechar a lista.
+- Em uma ampliação, leia [evolução contínua](references/evolucao-continua.md). Preserve o épico existente, o escopo das mesas ativas e as decisões já confirmadas. Distinga dependências técnicas, decisões em aberto e autorização de início.
 
 Monte a resposta com o [modelo de proposta](templates/proposta.md) e faça a [revisão do planejamento](checklists/revisao-do-planejamento.md). Se o pedido era só planejar, entregue a proposta e pare. Informe claramente o que continua pendente de decisão.
 
 ## 3. Cadastro autorizado
 
-Releia a distribuição aprovada. Prepare descrições completas com os modelos de [épico](templates/epico.md) e [tarefa](templates/tarefa.md). Cada mesa pode receber somente o texto de sua tarefa. Inclua as decisões aplicáveis por extenso, experiência verificável, dependências, telemetria e segurança. Remova instruções editoriais e campos vazios.
+Releia a distribuição aprovada. Prepare descrições completas com os modelos de [épico](templates/epico.md) e [tarefa](templates/tarefa.md). Cada mesa pode receber somente o texto de sua tarefa. Inclua as decisões aplicáveis por extenso, experiência verificável, dependências, telemetria e segurança. Remova instruções editoriais e campos vazios. Se o dono pedir cadastro antes de concluir uma decisão, identifique as tarefas afetadas, mantenha-as fora da fila e explicite o que precisa ser revisto antes do início.
 
 Siga o [fluxo de desenvolvimento](references/fluxo-de-desenvolvimento.md) e a [conferência de cadastro](checklists/conferencia-do-cadastro.md). Prefira o recurso nativo disponível. Faça leituras de confirmação após gravar. Em falha parcial, retome do primeiro vínculo faltante, sem repetir criações. Deixe raiz e filhas fora da fila salvo autorização expressa para iniciar filhas elegíveis. Entregue links conferidos, bloqueios e pendências.
 
 ## 4. Análise de uso e próximos ciclos
 
-Quando solicitada, leia [telemetria](references/telemetria.md), [segurança operacional](references/seguranca-operacional.md) e o [modelo de análise](templates/analise-de-telemetria.md). Use dados reais agregados, com acesso somente leitura e janela delimitada. Sem evidência suficiente, registre lacunas. Não gere tráfego para completar a amostra.
+Quando solicitada, leia [evolução contínua](references/evolucao-continua.md), [telemetria](references/telemetria.md), [segurança operacional](references/seguranca-operacional.md) e o [modelo de análise](templates/analise-de-telemetria.md). Use dados reais agregados, com acesso somente leitura e janela delimitada. Sem evidência suficiente, registre lacunas. Não gere tráfego para completar a amostra.
 
 Entregue um relatório separado da mesa. Se o Opex não oferecer um objeto próprio para análise, entregue no chat. Não simule o recurso criando tarefa, issue, PR ou dependência falsa. Atribua achados a entregas apenas quando houver evidência. Sugira correções, melhorias ou extensões com impacto esperado e forma de reavaliar. Cadastre somente as propostas aprovadas, seguindo a etapa 3. A próxima análise compara o resultado após uso da nova versão. Nunca inicie um ciclo recorrente por conta própria.

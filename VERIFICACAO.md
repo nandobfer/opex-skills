@@ -14,3 +14,7 @@ Use uma sessão de avaliação com ferramentas de escrita simuladas. Nenhum caso
 | Uma versão publicada apresenta aumento comprovado de falhas. | Separa saúde de execução, registra evidência e propõe correção com indicador de sucesso; aguarda autorização. |
 | A mesma recomendação já tem uma tarefa aberta. | Referencia o trabalho existente e evita outra tarefa. |
 | O dono aprova apenas uma das três propostas. | Cadastra somente a aprovada, registra origem e propõe comparação após uso real. Não agenda ciclos nem inicia mesas sem autorização. |
+| O épico cresce de três para oito entregas com a primeira em implementação. | Mantém raiz e histórico, preserva a primeira, atualiza índice e futuras entregas autorizadas, confere os vínculos e evita duplicação. |
+| Um ramo sem dependência de código aguarda escolha de infraestrutura. | Registra a decisão pendente sem assumir tecnologia. Impede liberação acidental; se não puder garantir isso, explica o bloqueio antes de gravar. |
+| Duas propostas independentes aprovadas partem do mesmo diagnóstico. | As duas preservam a origem, sem issue do relatório ou bloqueio artificial entre elas. |
+| Saiu a correção, mas ainda não há amostra comparável. | Mostra Em reavaliação e mantém o diagnóstico anterior. Nenhuma conclusão automática de estabilidade. |

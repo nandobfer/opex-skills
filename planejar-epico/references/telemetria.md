@@ -4,6 +4,8 @@
 
 Pergunte o que mudaria a próxima decisão. Comece com um resultado de uso e um risco técnico. Se uma métrica existente responder à pergunta, indique como consultá-la. Se faltar instrumentação, incorpore a coleta mínima à própria experiência. Exija teste de emissão em sucesso e falha, sem gerar carga no servidor.
 
+Quando a arquitetura ainda estiver em discussão, separe sinais desejados de fontes disponíveis. Documente o que já pode ser medido com os recursos do projeto e o que depende de decisão. Mantenha a coleta independente de um fornecedor até existir escolha confirmada. Uma solução compartilhada futura não deve bloquear uma entrega que já consegue medir o comportamento com segurança.
+
 | Pergunta | Sinal útil | Contexto da comparação |
 |---|---|---|
 | A pessoa conclui o fluxo? | Tentativas, conclusões e falhas por etapa; taxa com denominador explícito | Versão, ambiente e entrada no fluxo |
@@ -25,11 +27,14 @@ Use a infraestrutura existente. Agregue eventos frequentes em janelas, limite fr
 
 | Sinal de saúde sugerido | Critério |
 |---|---|
+| Não avaliada | Nenhuma avaliação foi realizada para a entrega. |
 | Aguardando dados | Não houve uso suficiente, há lacuna de coleta ou a evidência ficou desatualizada. |
 | Estável | Evidência suficiente dentro do esperado, sem regressão relevante nos sinais cobertos. |
 | Pode melhorar | Oportunidade mensurável com fluxo ainda utilizável; descreva o ganho possível. |
+| Atenção | Há sinal preocupante de degradação; explicite a incerteza ou o impacto ainda por confirmar. |
 | Com problema | Evidência de falha, degradação relevante ou quebra de meta; registre impacto e urgência. |
+| Em reavaliação | Uma mudança corretiva foi publicada e ainda precisa de uso comparável. Preserve o diagnóstico anterior. |
 
 5. Se a atribuição for incerta, mantenha o achado no épico e liste as hipóteses. Entregue o [relatório de análise](../templates/analise-de-telemetria.md). Não altere o grafo sem capacidade e autorização para isso.
 6. Compare cada recomendação com tarefas abertas, decisões descartadas e análises anteriores. Vincule a um item existente quando aplicável. Proponha só melhorias concretas com benefício, custo/risco qualitativo e indicador de sucesso. O dono pode aprovar apenas parte delas.
-7. Após as mudanças aprovadas entrarem em uso, compare com a linha de base preservada. Registre se o achado foi resolvido, persistiu, regrediu ou ficou inconclusivo. Sem novidade relevante, encerre o relatório sem criar trabalho. Respeite a cadência autorizada e evite repetir propostas.
+7. Após as mudanças aprovadas entrarem em uso, compare com a linha de base preservada. Classifique o achado como resolvido, parcialmente resolvido, persistente, regressão ou inconclusivo. Uma consulta que falhou não apaga o histórico. Sem novidade relevante, encerre o relatório sem criar trabalho. Respeite a cadência autorizada e evite repetir propostas.

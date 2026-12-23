@@ -13,11 +13,17 @@
 ## Decisões aprovadas
 {D1… com o texto completo das decisões, limites e consequências.}
 
+## Decisões em aberto
+{Questão, entregas afetadas, condição de início, proteção efetiva contra início indevido e itens a revisar quando houver decisão.}
+
 ## Sequência e integração
 {Grafo, ondas, ramos independentes, critério de liberação e confirmações humanas.}
 
 ## Observabilidade e análise de uso
-{O que medir desde a primeira entrega, quando analisar e como avaliar os ganhos. Relatório separado do desenvolvimento; a análise fica fora da fila e da contagem de filhas.}
+{Sinais por entrega, fontes existentes, amostra, janela e critério para reavaliar após publicação. Relatório separado do desenvolvimento; a análise fica fora da fila e da contagem de filhas. Registrar acompanhamento apenas se autorizado.}
+
+## Histórico de evolução
+{Escopo original preservado, ciclos, achados, decisões sobre propostas, novas entregas aprovadas e comparação dos resultados.}
 
 ## Fora do escopo
 {Limites e complementos adiados.}

@@ -8,7 +8,7 @@
 ## Saúde por entrega
 | Entrega | Saúde observada | Sinal, unidade e amostra | Referência | Confiança e motivo |
 |---|---|---|---|---|
-| {vínculo} | {Aguardando dados / Estável / Pode melhorar / Com problema} | {medição} | {base ou meta} | {justificativa} |
+| {vínculo} | {Não avaliada / Aguardando dados / Estável / Pode melhorar / Atenção / Com problema / Em reavaliação} | {medição} | {base ou meta} | {justificativa} |
 
 ## Achados
 Para cada achado, indicar observação, impacto, quais entregas podem estar relacionadas, hipóteses, evidência contrária, prioridade e próxima verificação. Separar fatos das hipóteses. Preservar a privacidade das fontes.
@@ -16,9 +16,12 @@ Para cada achado, indicar observação, impacto, quais entregas podem estar rela
 ## Propostas para decisão
 | Proposta | Origem | Benefício esperado | Custo e risco | Como verificar | Vínculo existente |
 |---|---|---|---|---|---|
-| {correção, melhoria ou extensão} | {achado} | {efeito} | {estimativa qualitativa} | {comparação após publicação} | {tarefa ou nenhuma} |
+| {correção, otimização, melhoria ou expansão} | {análise e achado} | {efeito} | {estimativa qualitativa} | {comparação após publicação} | {tarefa ou nenhuma} |
 
 Se não houver ação sustentada pelos dados, omitir a tabela e explicar por quê. Nenhuma proposta cria trabalho automaticamente.
 
+## Comparação entre ciclos
+{Para cada achado anterior: entrega corretiva, versões e janelas comparáveis, amostras, variação, impacto e desfecho: resolvido, parcialmente resolvido, persistente, regressão ou inconclusivo.}
+
 ## Próxima análise
-{O que comparar, versão ou janela necessária, gatilho de reavaliação e quais achados anteriores foram resolvidos, persistiram ou ficaram inconclusivos.}
+{O que comparar, versão ou janela necessária, condição de reavaliação e limites de acompanhamento autorizados.}

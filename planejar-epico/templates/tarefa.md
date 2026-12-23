@@ -8,6 +8,12 @@
 ## Dependências
 {Links confirmados, resultado necessário de cada pré-requisito e como verificar a incorporação. Se nenhuma, declarar.}
 
+## Condições de início
+{Decisão pendente, se houver, e o que revisar antes da liberação. Distinguir de bloqueios por código.}
+
+## Origem da evolução
+{Somente para mudanças propostas por uma análise: referência ao ciclo e ao achado, linha de base, benefício esperado e como reavaliar. A origem não cria dependência no GitHub.}
+
 ## Experiência do usuário e referências
 **A experiência do usuário é o principal critério de aceite.** {Referência real e comportamento a reproduzir. Caminho principal, estados de espera, vazio, erro e recuperação, dispositivos, acessibilidade e permissões aplicáveis.}
 
